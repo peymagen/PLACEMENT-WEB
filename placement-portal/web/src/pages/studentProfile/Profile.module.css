@@ -1,0 +1,109 @@
+.container {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Stepper at the top */
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  padding: 20px;
+  gap: 10px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: rgb(0 0 0 / 16%);
+  transition: all 0.3s ease;
+  cursor: default;
+  flex: 1;
+  justify-content: center;
+}
+
+.stepNumber {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #6c757d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.8rem;
+  color: #fff;
+}
+
+.stepTitle {
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.active {
+  background-color: #e5e5e5;
+  color: #14213d;
+}
+
+.active .stepNumber {
+  background-color: #fca311;
+  color: #000;
+}
+
+.completed .stepNumber {
+  background-color: #00b894;
+}
+
+/* Content area */
+.content {
+  flex: 1;
+  background-color: #ffffff;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .stepper {
+    padding: 15px 10px;
+  }
+
+  .step {
+    min-width: 100px;
+    padding: 6px 8px;
+  }
+
+  .stepTitle {
+    font-size: 0.75rem;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .step {
+    flex-wrap: wrap;
+    flex-direction: column;
+  }
+}
+@media screen and (max-width: 1080px) {
+  .stepTitle {
+    white-space: normal;
+    text-align: center;
+  }
+}
+@media screen and (max-width: 880px) {
+  .step {
+    display: none;
+  }
+  .active {
+    display: flex;
+    white-space: nowrap;
+    text-align: center;
+    flex-wrap: nowrap;
+    flex-direction: row;
+  }
+}

@@ -1,0 +1,70 @@
+.form {
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  margin-top: 5rem;
+}
+
+.header2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  text-align: left;
+  border-bottom: 3px solid var(--secondary-color);
+  color: var(--dark-text-color);
+}
+
+.formSection {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.dropzone {
+  margin-top: 0.5rem;
+  padding: 20px;
+  border: 2px dashed #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  text-align: center;
+  cursor: pointer;
+  color: #555;
+  height: 200px;
+  align-content: center;
+}
+
+.dropzone p {
+  margin: 0;
+}
+
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 1rem;
+}
+
+.flexSections {
+  display: flex;
+  gap: 1rem;
+}
+.flexSections > div:first-child {
+  flex: 3;
+}
+.flexSections > div:last-child {
+  flex: 1;
+}
+
+@media screen and (max-width: 768px) {
+  .flexSections {
+    display: block;
+  }
+  .flexSections > div:first-child,
+  .flexSections > div:last-child {
+    flex: none;
+  }
+}

@@ -1,0 +1,92 @@
+.container {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fa;
+}
+
+/* Left Panel (Sidebar) */
+.leftPanel {
+  position: fixed;
+  width: -webkit-fill-available;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+/* Stepper */
+.stepper {
+  display: flex;
+  justify-content: space-around;
+  gap: 16px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: rgb(0 0 0 / 16%);
+  transition: background-color 0.3s ease;
+  cursor: default;
+}
+
+.stepNumber {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #6c757d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: #fff;
+}
+
+.stepTitle {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.active {
+  background-color: #e5e5e5;
+  color: #14213d;
+}
+
+.active .stepNumber {
+  background-color: #fca311;
+  color: #000;
+}
+
+.completed .stepNumber {
+  background-color: #00b894;
+}
+
+/* Right Panel (Form Section) */
+.rightPanel {
+  flex: 1;
+  background-color: #ffffff;
+  overflow-y: auto;
+}
+
+@media screen and (max-width: 1180px) {
+  .step {
+    display: block;
+    width: 100%;
+    place-items: center;
+  }
+  .stepTitle {
+    text-align: center;
+  }
+}
+@media screen and (max-width: 680px) {
+  .active {
+    display: flex !important;
+    width: 100%;
+  }
+  .step {
+    display: none;
+  }
+}

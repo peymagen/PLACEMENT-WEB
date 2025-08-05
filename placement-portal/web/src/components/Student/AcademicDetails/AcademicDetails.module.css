@@ -1,0 +1,168 @@
+.form {
+  margin: 0 auto;
+  padding: 0 24px;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.header2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  text-align: left;
+  border-bottom: 3px solid var(--secondary-color);
+  color: var(--dark-text-color);
+}
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.headAction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.headAction > button {
+  width: auto;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 1rem;
+}
+
+.dialogOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.dialogBox {
+  background: #ffffff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 600px;
+  padding: 24px 32px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  overflow-y: auto;
+}
+
+.dialogHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.dialogHeader h2 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: #333333;
+}
+
+.closeBtn {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #999999;
+  transition: color 0.2s ease-in-out;
+}
+
+.closeBtn:hover {
+  color: #ff4d4f;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  justify-items: stretch;
+  justify-content: center;
+}
+
+.dialog {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-around;
+}
+
+.deleteBtn {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+@media (min-width: 640px) {
+  .form {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+  }
+}
+
+.form :global(input[type="file"]) {
+  grid-column: span 2;
+}
+
+.form :global(button[type="submit"]) {
+  grid-column: span 2;
+  margin-top: 12px;
+}
+
+@media screen and (max-width: 480px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+  .buttonGroup {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .buttonGroup button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .headAction > button {
+    width: 100%;
+  }
+  .dialogBox {
+    height: 100%;
+    align-content: center;
+    padding: 20px 10px;
+    width: 100%;
+  }
+}

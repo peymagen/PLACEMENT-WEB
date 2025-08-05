@@ -1,0 +1,114 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.header > h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+.header > button {
+  transform: none;
+  width: fit-content;
+  height: fit-content;
+  align-self: self-end;
+}
+.dialogOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dialogBox {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  overflow-y: auto;
+}
+
+.dialogHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dialogHeader > h2 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+.closeBtn {
+  align-self: start;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.dialog {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-around;
+}
+
+.deleteBtn {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+@media screen and (max-width: 480px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+  .buttonGroup {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .buttonGroup button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .headAction > button {
+    width: 100%;
+  }
+  .dialogBox {
+    height: 100%;
+    align-content: center;
+    padding: 20px 10px;
+    width: 100%;
+  }
+}

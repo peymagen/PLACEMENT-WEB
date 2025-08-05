@@ -1,0 +1,195 @@
+/* StudentResume.module.css */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 1rem;
+}
+.header button {
+  width: auto;
+}
+.printButton {
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.printButton:hover {
+  background-color: #1a252f;
+}
+
+.resumeContainer {
+  background-color: white;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+.section {
+  margin-bottom: 30px;
+  page-break-inside: avoid;
+}
+
+.sectionTitle {
+  background-color: rgb(from var(--primary-color) r g b / 0.2);
+  padding: 8px 12px;
+  font-weight: bold;
+  border-left: 4px solid var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.personalInfo {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.profilePic {
+  width: 150px;
+  height: 150px;
+  border-radius: 4px;
+  object-fit: cover;
+  margin-right: 20px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  align-self: center;
+}
+.infoBlock {
+  display: block;
+}
+.infoBlock > h1 {
+  margin: 0;
+  font-weight: 400;
+}
+.infoBlock > div,
+.infoBlock p {
+  margin: 0;
+}
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+.infoItem {
+  margin-bottom: 8px;
+}
+
+.infoLabel {
+  font-weight: bold;
+  color: #555;
+  margin-right: 5px;
+}
+.verticalSpace {
+  padding: 10px 0;
+}
+.pilsBox {
+  padding: 0 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.pilsBox > span {
+  background-color: rgb(from var(--primary-color) r g b / 0.7);
+  color: #fff;
+  padding: 0 15px;
+  border-radius: 15px;
+}
+
+.block {
+  margin: 1rem;
+  border-bottom: 1px solid #d7d7d7;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.table th,
+.table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.table th {
+  background-color: #f2f2f2;
+}
+
+.activityItem {
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+.activityItem:last-child,
+.block:last-child {
+  border: none;
+}
+.activityHeader {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.activityDetails {
+  padding-left: 15px;
+}
+
+.activityDetails div {
+  margin-bottom: 5px;
+}
+
+.linksList {
+  list-style-type: none;
+  padding: 0;
+}
+
+.linksList li {
+  margin-bottom: 8px;
+}
+
+.linksList a {
+  color: #2c3e50;
+  text-decoration: none;
+}
+
+.linksList a:hover {
+  text-decoration: underline;
+}
+
+@media print {
+  .printButton {
+    display: none;
+  }
+
+  .container {
+    padding: 0;
+  }
+
+  .resumeContainer {
+    box-shadow: none;
+    padding: 0;
+  }
+}

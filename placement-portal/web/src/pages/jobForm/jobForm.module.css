@@ -1,0 +1,87 @@
+/* Modal Styles */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 600px;
+  z-index: 1000;
+}
+
+.modal h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.form {
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  margin-top: 5rem;
+}
+
+.header2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  text-align: left;
+  border-bottom: 3px solid var(--secondary-color);
+  color: var(--dark-text-color);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.header > h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+.header > button {
+  transform: none;
+  width: fit-content;
+  height: fit-content;
+  align-self: self-end;
+}
+.row {
+  display: flex;
+  gap: 1rem;
+}
+.row > div {
+  width: 100%;
+}
+.buttonGroup {
+  display: flex;
+  gap: 1rem;
+}
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+@media screen and (max-width: 768px) {
+  .row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
